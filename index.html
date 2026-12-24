@@ -25,15 +25,74 @@
       </nav>
       <p class="status">Seeking summer 2027 research internships and full-time research roles starting in late 2027.</p>
       <nav class="sections" aria-label="Sections">
-        <a href="#publications">Publications</a>
-        <a href="#cv">CV</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <a href="#cv">CV</a>
+        <a href="#publications">Publications</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
+
+    <section id="about">
+      <h2>About</h2>
+      <h3>Education</h3>
+      <p>I am a Ph.D. candidate in Data Science at Stevens Institute of Technology in Hoboken, New Jersey, advised by Dr. Ping Wang, and I expect to graduate in December 2027. Before Stevens, I earned a B.A. in Mathematics and Computer Science and an M.S. in Computer Science at Boston University, where I worked as a research assistant on clinical symptom modeling and large-scale text analysis. I then joined HALO as a data scientist and built a clinical information-extraction pipeline with Beth Israel Deaconess Medical Center.</p>
+
+      <h3>Research focus and interests</h3>
+      <p>My research asks when a language model&rsquo;s analysis of data can be trusted, and how to make it trustworthy. I started in clinical NLP, coding symptoms from medical text with grounded evidence (TACO) and reconstructing symptom timelines with a generator&ndash;verifier loop (CRAFT). My recent work, STRATA, evaluates models on testing statistical hypotheses over clinical timelines, with gold for every decision on the way to a verdict. It shows that models often reach the right answer from the wrong evidence, a failure that accuracy alone hides, and it introduces ART, a staged method that turns each decision into an output that can be checked.</p>
+      <p>Gold at every stage is also a training signal, and that has drawn me to post-training. I am interested in when fine-tuning pays off and when retrieval is enough, and in training models against reward models only where those reward models have been shown to be reliable.</p>
+      <ul class="interests">
+        <li>LLM evaluation and benchmarks</li>
+        <li>Verifier-guided reasoning</li>
+        <li>Post-training and reward modeling</li>
+        <li>Clinical and scientific NLP</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Get in touch</h2>
+      <p>I welcome questions about my work and am always glad to talk about collaboration, especially on evaluation, reward modeling and post-training, or language models for clinical and scientific data. I am also looking for summer 2027 research internships and full-time research roles starting in late 2027. The best way to reach me is email at <a href="mailto:che14@stevens.edu">che14@stevens.edu</a>.</p>
+    </section>
+
+    <section id="cv">
+      <h2>CV <a class="button" href="cv.pdf">Download PDF</a></h2>
+
+      <h3>Education</h3>
+      <dl class="cv">
+        <dt>2022&ndash;present</dt>
+        <dd><b>Ph.D. in Data Science</b>, Stevens Institute of Technology<br><span class="muted">Advisor: Dr. Ping Wang &middot; Expected December 2027</span></dd>
+        <dt>2019&ndash;2021</dt>
+        <dd><b>M.S. in Computer Science</b>, Boston University</dd>
+        <dt>2015&ndash;2019</dt>
+        <dd><b>B.A. in Mathematics &amp; Computer Science</b>, Boston University</dd>
+      </dl>
+
+      <h3>Experience</h3>
+      <dl class="cv">
+        <dt>2021&ndash;2022</dt>
+        <dd><b>Data Scientist</b>, HALO, LLC, Boston<br><span class="muted">Built a clinical information-extraction pipeline over 5,000+ colonoscopy reports with Beth Israel Deaconess Medical Center; raised entity-level F1 by 28% and cut clinician review time by 45%.</span></dd>
+        <dt>2020&ndash;2021</dt>
+        <dd><b>Research Assistant</b>, Boston University<br><span class="muted">Symptom-cluster modeling for the Gulf War Illness project; bilingual media analytics over 1M+ news articles.</span></dd>
+        <dt>2018&ndash;2019</dt>
+        <dd><b>Internships</b>: Algorithm Engineer, Cloudwalk (Shanghai); Data Engineer, IBM China (Beijing)</dd>
+      </dl>
+
+      <h3>Honors and Grants</h3>
+      <ul class="plain">
+        <li>Co-PI, NSF ACCESS Discover allocation (computing resources), 2026</li>
+        <li>NSF Student Travel Award, SIAM SDM 2026</li>
+        <li>NSF Student Travel Award, IEEE/ACM CHASE 2025</li>
+        <li>Provost Doctoral Fellowship, Stevens Institute of Technology</li>
+      </ul>
+
+      <h3>Teaching and Service</h3>
+      <ul class="plain">
+        <li>Teaching Assistant, CS 559 Machine Learning (Spring 2024, Spring 2026) and CS 583 Deep Learning (Spring 2025), Stevens</li>
+        <li>Reviewer: NeurIPS, KDD, AAAI, EMNLP, ACL Rolling Review, COLING, CIKM, LREC, EAAI; <i>Neuroscience Informatics</i></li>
+      </ul>
+    </section>
 
     <section id="publications">
       <h2>Publications</h2>
@@ -75,65 +134,6 @@
         </li>
       </ol>
       <p class="note">Full list on <a href="https://scholar.google.com/citations?user=i8Oj3QIAAAAJ">Google Scholar</a>.</p>
-    </section>
-
-    <section id="cv">
-      <h2>CV <a class="button" href="cv.pdf">Download PDF</a></h2>
-
-      <h3>Education</h3>
-      <dl class="cv">
-        <dt>2022&ndash;present</dt>
-        <dd><b>Ph.D. in Data Science</b>, Stevens Institute of Technology<br><span class="muted">Advisor: Dr. Ping Wang &middot; Expected December 2027</span></dd>
-        <dt>2019&ndash;2021</dt>
-        <dd><b>M.S. in Computer Science</b>, Boston University</dd>
-        <dt>2015&ndash;2019</dt>
-        <dd><b>B.A. in Mathematics &amp; Computer Science</b>, Boston University</dd>
-      </dl>
-
-      <h3>Experience</h3>
-      <dl class="cv">
-        <dt>2021&ndash;2022</dt>
-        <dd><b>Data Scientist</b>, HALO, LLC, Boston<br><span class="muted">Built a clinical information-extraction pipeline over 5,000+ colonoscopy reports with Beth Israel Deaconess Medical Center; raised entity-level F1 by 28% and cut clinician review time by 45%.</span></dd>
-        <dt>2020&ndash;2021</dt>
-        <dd><b>Research Assistant</b>, Boston University<br><span class="muted">Symptom-cluster modeling for the Gulf War Illness project; bilingual media analytics over 1M+ news articles.</span></dd>
-        <dt>2018&ndash;2019</dt>
-        <dd><b>Internships</b>: Algorithm Engineer, Cloudwalk (Shanghai); Data Engineer, IBM China (Beijing)</dd>
-      </dl>
-
-      <h3>Honors and Grants</h3>
-      <ul class="plain">
-        <li>Co-PI, NSF ACCESS Discover allocation (computing resources), 2026</li>
-        <li>NSF Student Travel Award, SIAM SDM 2026</li>
-        <li>NSF Student Travel Award, IEEE/ACM CHASE 2025</li>
-        <li>Provost Doctoral Fellowship, Stevens Institute of Technology</li>
-      </ul>
-
-      <h3>Teaching and Service</h3>
-      <ul class="plain">
-        <li>Teaching Assistant, CS 559 Machine Learning (Spring 2024, Spring 2026) and CS 583 Deep Learning (Spring 2025), Stevens</li>
-        <li>Reviewer: NeurIPS, KDD, AAAI, EMNLP, ACL Rolling Review, COLING, CIKM, LREC, EAAI; <i>Neuroscience Informatics</i></li>
-      </ul>
-    </section>
-
-    <section id="about">
-      <h2>About</h2>
-      <h3>Education</h3>
-      <p>I am a Ph.D. candidate in Data Science at Stevens Institute of Technology in Hoboken, New Jersey, advised by Dr. Ping Wang, and I expect to graduate in December 2027. Before Stevens, I earned a B.A. in Mathematics and Computer Science and an M.S. in Computer Science at Boston University, where I worked as a research assistant on clinical symptom modeling and large-scale text analysis. I then joined HALO as a data scientist and built a clinical information-extraction pipeline with Beth Israel Deaconess Medical Center.</p>
-
-      <h3>Research focus and interests</h3>
-      <p>My research asks when a language model&rsquo;s analysis of data can be trusted, and how to make it trustworthy. I started in clinical NLP, coding symptoms from medical text with grounded evidence (TACO) and reconstructing symptom timelines with a generator&ndash;verifier loop (CRAFT). My recent work, STRATA, evaluates models on testing statistical hypotheses over clinical timelines, with gold for every decision on the way to a verdict. It shows that models often reach the right answer from the wrong evidence, a failure that accuracy alone hides, and it introduces ART, a staged method that turns each decision into an output that can be checked.</p>
-      <p>Gold at every stage is also a training signal, and that has drawn me to post-training. I am interested in when fine-tuning pays off and when retrieval is enough, and in training models against reward models only where those reward models have been shown to be reliable.</p>
-      <ul class="interests">
-        <li>LLM evaluation and benchmarks</li>
-        <li>Verifier-guided reasoning</li>
-        <li>Post-training and reward modeling</li>
-        <li>Clinical and scientific NLP</li>
-      </ul>
-    </section>
-
-    <section id="contact">
-      <h2>Get in touch</h2>
-      <p>I welcome questions about my work and am always glad to talk about collaboration, especially on evaluation, reward modeling and post-training, or language models for clinical and scientific data. I am also looking for summer 2027 research internships and full-time research roles starting in late 2027. The best way to reach me is email at <a href="mailto:che14@stevens.edu">che14@stevens.edu</a>.</p>
     </section>
 
   </main>
